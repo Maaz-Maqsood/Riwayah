@@ -1,20 +1,20 @@
 {
   "expo": {
     "name": "Riwayah",
-    "slug": "hadith-reader",
+    "slug": "riwayah",
     "version": "1.2.1",
     "orientation": "portrait",
-    "icon": "./assets/icon.jpg",
+    "icon": "./assets/icon.png",
     "ios": {
       "supportsTablet": true
     },
     "android": {
       "package": "com.jamiulilm.hadithreader",
-      "icon": "./assets/icon.jpg",
+      "icon": "./assets/icon.png",
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.jpg"
+      "favicon": "./assets/favicon.png"
     },
     "plugins": [
       [
@@ -76,8 +76,9 @@
         "style": "light"
       },
       "eas": {
-        "projectId": "2d9102d9-e7a1-4bb5-81fe-1778ac885eb8"
+        "projectId": "5961beb7-7531-42da-b75a-b9947ddc3bec"
       }
-    }
+    },
+    "owner": "arthur_morgan_1899"
   }
 }
