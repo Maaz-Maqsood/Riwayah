@@ -1,0 +1,55 @@
+ABOUT Riwayah
+
+**A Personal Project Built with Faith, Passion, and Purpose**
+
+Assalamu Alaikum wa Rahmatullahi wa Barakatuh!
+
+My name is the Muadh Maqsood, and I am an 18-year-old student who has completed intermediate education. I am still learning, exploring technology, and trying to improve my skills.
+
+Riwayah started as a personal project. Initially, I built this application simply for myself because I wanted a convenient way to read, explore, and stay connected with the teachings of Islam. What began as a small personal idea gradually turned into something I wanted to share with others.
+
+I am not a professional software developer or someone with years of experience in the technology industry. I am simply a student with an interest in technology, a willingness to learn, and a desire to create something meaningful.
+
+**Why I Created This App**
+
+The purpose behind Riwayah is simple: to make accessing Islamic knowledge more convenient and provide a pleasant reading experience.
+
+I wanted to create an application that I would genuinely enjoy using myself. Throughout its development, I have tried to focus on simplicity, usability, accessibility, and a clean interface.
+
+My hope is that this application can also be useful to other Muslims who wish to read and explore Hadith in their daily lives.
+
+**My Vision**
+
+I believe that meaningful projects do not always have to begin with big teams, large budgets, or professional experience. Sometimes, they begin with a simple idea and the determination to bring it to life.
+
+Riwayah is my small attempt to combine my interest in technology with my desire to contribute something beneficial to the Muslim community.
+
+I hope to continue improving this application, introducing useful features, fixing issues, and making the overall experience better with time.
+
+**A Note to Users**
+
+This application is still a work in progress. I am continuously learning and working to improve its functionality, design, and reliability.
+
+If you encounter any bugs, errors, or have suggestions for improvements, your feedback is always appreciated. Every suggestion helps me learn and make the application better.
+
+Please remember that I am an individual developer, and this project is something I work on with personal dedication.
+
+**A Final Word**
+
+I do not consider this application a major achievement. Instead, I see it as a beginning — a small step in my journey of learning, building, and hopefully doing something beneficial.
+
+If even one person finds this application useful and benefits from reading Hadith through it, I will consider that a meaningful outcome.
+
+May Allah accept this humble effort, forgive my shortcomings, put barakah in this work, and make it a source of benefit for others.
+
+JazakAllahu Khairan for using Riwayah!
+
+With sincere regards,
+
+**The Developer of Riwayah**
+
+*Built with passion. Improved with patience. Created with a purpose.*
+
+والله ولي التوفيق
+
+*And Allah is the source of all success.*

@@ -1,0 +1,83 @@
+{
+  "expo": {
+    "name": "Riwayah",
+    "slug": "hadith-reader",
+    "version": "1.2.1",
+    "orientation": "portrait",
+    "icon": "./assets/icon.jpg",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.jamiulilm.hadithreader",
+      "icon": "./assets/icon.jpg",
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.jpg"
+    },
+    "plugins": [
+      [
+        "expo-font",
+        {
+          "fonts": [
+            "./assets/fonts/Amiri-Regular.ttf",
+            "./assets/fonts/Amiri-Bold.ttf",
+            "./assets/fonts/BeaconhouseNastaliq-Regular.ttf"
+          ],
+          "android": {
+            "fonts": [
+              {
+                "fontFamily": "Amiri",
+                "fontDefinitions": [
+                  {
+                    "path": "./assets/fonts/Amiri-Regular.ttf",
+                    "weight": 400
+                  },
+                  {
+                    "path": "./assets/fonts/Amiri-Bold.ttf",
+                    "weight": 700
+                  }
+                ]
+              },
+              {
+                "fontFamily": "Beaconhouse Nastaliq",
+                "fontDefinitions": [
+                  {
+                    "path": "./assets/fonts/BeaconhouseNastaliq-Regular.ttf",
+                    "weight": 400
+                  }
+                ]
+              }
+            ]
+          },
+          "ios": {
+            "fonts": [
+              "./assets/fonts/Amiri-Regular.ttf",
+              "./assets/fonts/Amiri-Bold.ttf",
+              "./assets/fonts/BeaconhouseNastaliq-Regular.ttf"
+            ]
+          }
+        }
+      ],
+      [
+        "expo-navigation-bar",
+        {
+          "enforceContrast": false,
+          "style": "light"
+        }
+      ],
+      "expo-sqlite",
+      "expo-sharing"
+    ],
+    "extra": {
+      "expo-navigation-bar": {
+        "enforceContrast": false,
+        "style": "light"
+      },
+      "eas": {
+        "projectId": "2d9102d9-e7a1-4bb5-81fe-1778ac885eb8"
+      }
+    }
+  }
+}
