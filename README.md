@@ -1,48 +1,95 @@
-# Riwayah
+<div align="center">
+  <img src="assets/icon.png" alt="Riwayah app icon" width="128" />
+  <h1>Riwayah</h1>
+  <p><strong>Wisdom for every day.</strong></p>
+  <p>A calm, personal space to explore hadith, read at your pace, and reflect in the language that feels like home.</p>
+  <p>
+    <a href="https://expo.dev"><img alt="Expo SDK 58" src="https://img.shields.io/badge/Expo-SDK%2058-4630EB?logo=expo&logoColor=white"></a>
+    <a href="https://reactnative.dev"><img alt="React Native 0.88" src="https://img.shields.io/badge/React%20Native-0.88-20232A?logo=react&logoColor=61DAFB"></a>
+    <img alt="TypeScript 6" src="https://img.shields.io/badge/TypeScript-6-3178C6?logo=typescript&logoColor=white">
+    <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white">
+  </p>
+  <p>
+    <a href="#highlights">Highlights</a> ·
+    <a href="#offline-by-choice">Offline by choice</a> ·
+    <a href="#get-started">Get started</a> ·
+    <a href="#build-an-android-apk">Build</a>
+  </p>
+</div>
 
-Riwayah is an Android-first mobile app for exploring hadith collections and reading narrations. It uses the Jamiul Ilm API to find books, editions, chapters, and hadith, with a reader designed for comfortable use on a phone.
+---
 
-## Features
+## A thoughtful way to read
 
-- **Browse collections:** Explore available books and editions, then open a book by chapter instead of loading every hadith at once.
-- **Search and read:** Search hadith and open individual narrations in a focused reader. Move between the previous and next hadith, with the current position and total count displayed.
-- **Search across collections:** Enter a hadith number on the home screen to look it up across all available collections at once. Results use the selected language when available, show full narration text on expansion, and report any collections that could not be reached.
-- **Compare translations:** Open a hadith and expand its translation comparison to view the same narration in other available editions of that collection.
-- **Choose a language:** Use the shared language selector while browsing and reading.
-- **Save and share:** Save hadith directly into one or more persistent folders. The Saved tab opens folder-specific reading lists rather than showing an unorganized list; copy and share narrations from their detail pages.
-- **Read offline:** Download an edition to the device and access downloaded editions from the Downloads section. Edition data, app settings, and saved hadith are stored locally with SQLite.
-- **Personalize the display:** Open Settings from the top bar to choose one of seven color themes, including a pure black-and-white high-contrast palette; select from six text sizes that scale throughout the app; choose fonts for Arabic, Urdu, English, and Hindi. The English font also styles the app interface, while language-specific choices apply to matching text. Show or hide hadith grades and reduce animations. Preferences are saved locally. Existing Amiri and Beaconhouse Nastaliq fonts remain the Arabic and Urdu defaults.
-- **Back up and restore:** Export app settings, saved hadith, and saved-folder organization to a portable JSON backup, or restore from a selected backup file. Restore merges saved entries and applies backed-up settings; downloaded editions are not included or changed.
-- **About and contact:** Read about Riwayah and its developer, and contact support from the About tab in the bottom navigation.
-- **See the Hijri date:** The home card shows the current Islamic date from AlAdhan. Its Gregorian/Hijri date pair is cached locally so it remains available offline and advances with the calendar day; offline month transitions use the tabular Hijri calendar until the next online refresh. Adjust it by up to two days in Settings to match local moon sighting; the correction is saved on the device.
-- **Keep your data:** Saved hadith, settings, and downloaded editions are stored in the app's local SQLite database and remain available after closing and reopening the app.
-- **Navigate consistently:** Use the shared app navigation to move between the library, reader, saved hadith, and downloads.
+Riwayah is a mobile hadith library built around focused reading. Browse available collections, find narrations, compare translations, and make the reading experience your own.
 
-## Run the app locally
+## Highlights
 
-Requirements: Node.js and npm. Install the project dependencies and start the Expo development server:
+| Discover | Read | Make it yours |
+| --- | --- | --- |
+| Browse books, editions, and chapters. Search by hadith number across available collections. | Read in a focused view, move between narrations, and compare translations from other editions. | Choose from seven themes, six text sizes, and language-specific fonts. Adjust the Hijri date, hide grades, or reduce motion. |
+
+### Keep what matters close
+
+- **Save with structure.** Organize narrations into folders and revisit them from the Saved tab.
+- **Back up your library.** Export or restore saved narrations, folders, and app preferences as JSON.
+- **Know the date.** See the Hijri date on the home screen. It is cached on-device and remains visible offline.
+- **Read in your language.** Choose available editions and personalize Arabic, Urdu, English, and Hindi fonts.
+
+## Offline by choice
+
+An edition that has not been downloaded is fetched when you open it for reading, but is **not saved as an offline copy automatically**. To keep it available without a connection, choose **Download** in the Downloads section.
+
+| Data | How Riwayah handles it |
+| --- | --- |
+| Online edition | Loaded for the current reading session; not persisted as an offline copy automatically. |
+| Downloaded edition | Stored locally only after you choose **Download**. |
+| Saved narrations and preferences | Stored on-device in SQLite. |
+| Hijri date | Cached locally, refreshed online when available, and shown offline. |
+
+## Get started
+
+### Requirements
+
+- Node.js and npm
+- A device, emulator, or development client supported by Expo
+
+### Run the app
 
 ```bash
 npm install
 npx expo start
 ```
 
-Use the Expo CLI prompts to open the app on a connected device, emulator, or development client.
+Follow the Expo CLI prompts to open Riwayah on a connected device or emulator.
+
+### Useful checks
+
+```bash
+npm run lint
+npx tsc --noEmit
+```
 
 ## Build an Android APK
 
-The `preview` EAS build profile is configured to produce an APK. Sign in to EAS, then run:
+The `preview` EAS profile produces an installable APK:
 
 ```bash
-npx eas-cli build --platform android --profile preview
+npx eas-cli@latest build --platform android --profile preview
 ```
 
-When the cloud build finishes, download the APK from the build page or the link printed by EAS.
+Sign in to EAS when prompted, then download the finished APK from the build page.
 
-## Data and technology
+## Under the hood
 
-Riwayah is built with Expo, React Native, and TypeScript. Online collection and narration data comes from the Jamiul Ilm API, and the homepage Hijri date is refreshed from AlAdhan and cached locally for offline use. All API requests time out after 15 seconds. Once downloaded, an edition can be read from local storage without fetching its contents again.
+- **App:** Expo, React Native, and TypeScript
+- **Hadith data:** [Jamiul Ilm Hadith API](https://jamiulilm.com/api/hadith-api)
+- **Hijri date:** [AlAdhan API](https://api.aladhan.com)
+- **Local storage:** Expo SQLite
+- **Request timeout:** 15 seconds
+
+Downloaded editions, saved narrations, folders, settings, and the Hijri date cache are stored in the app's local SQLite database. Backups include saved narrations, folders, and settings; downloaded editions are kept separate and are not included in a backup.
 
 ## Fonts and licenses
 
-The bundled font files and their SIL Open Font License notices are in `assets/fonts/` and `assets/fonts/licenses/`. The licensed font families include Gulzar, Lato, Merriweather, Mukta, Noto Naskh Arabic, Noto Nastaliq Urdu, Noto Sans Devanagari, and Scheherazade New.
+Bundled font files are in [`assets/fonts/`](assets/fonts/), with their SIL Open Font License notices in [`assets/fonts/licenses/`](assets/fonts/licenses/). Included families: Amiri, Beaconhouse Nastaliq, Gulzar, Lato, Merriweather, Mukta, Noto Naskh Arabic, Noto Nastaliq Urdu, Noto Sans Devanagari, and Scheherazade New.
