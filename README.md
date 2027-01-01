@@ -31,7 +31,7 @@ Riwayah is a mobile hadith library built around focused reading. Browse availabl
 
 ### Keep what matters close
 
-- **Save with structure.** Organize narrations into folders and revisit them from the Saved tab.
+- **Save and share.** Organize narrations into folders, then share them as text or a designed image.
 - **Back up your library.** Export or restore saved narrations, folders, and app preferences as JSON.
 - **Know the date.** See the Hijri date on the home screen. It is cached on-device and remains visible offline.
 - **Read in your language.** Choose available editions and personalize Arabic, Urdu, English, and Hindi fonts.
@@ -61,7 +61,13 @@ npm install
 npx expo start
 ```
 
-Follow the Expo CLI prompts to open Riwayah on a connected device or emulator.
+Hadith image sharing uses native view capture, which is not included in Expo Go. Build and install a development client before testing that feature:
+
+```bash
+npx expo run:android
+```
+
+Then start the app with `npx expo start` and open it in the development client.
 
 ### Useful checks
 

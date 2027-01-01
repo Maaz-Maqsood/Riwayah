@@ -13,6 +13,7 @@ import Download from 'lucide-react-native/icons/download';
 import Folder from 'lucide-react-native/icons/folder';
 import FolderPlus from 'lucide-react-native/icons/folder-plus';
 import Info from 'lucide-react-native/icons/info';
+import Image from 'lucide-react-native/icons/image';
 import Languages from 'lucide-react-native/icons/languages';
 import Library from 'lucide-react-native/icons/library';
 import Mail from 'lucide-react-native/icons/mail';
@@ -40,6 +41,7 @@ const icons = {
   folder: Folder,
   'folder-plus': FolderPlus,
   info: Info,
+  image: Image,
   languages: Languages,
   library: Library,
   mail: Mail,

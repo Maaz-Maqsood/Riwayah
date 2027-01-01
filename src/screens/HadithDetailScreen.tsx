@@ -4,6 +4,7 @@ import {
 import { AppText as Text } from '../components/AppText';
 import { AppIcon } from '../components/AppIcon';
 import { TranslationComparison } from '../components/TranslationComparison';
+import { HadithImageShareModal } from '../components/HadithImageShareModal';
 import { copyTextToClipboard } from '../services/copyTextToClipboard';
 import { shareHadithText } from '../services/shareHadithText';
 import { useTheme, type ThemeColors } from '../theme';
@@ -53,6 +54,7 @@ export function HadithDetailScreen({
     status: 'success' | 'error';
     message: string;
   } | null>(null);
+  const [imageShareVisible, setImageShareVisible] = useState(false);
   const shareTitle = `${book.name} · Hadith ${hadith.hadithnumber}`;
   const shareText = useMemo(
     () => formatHadithShareText(book, edition, hadith),
@@ -198,6 +200,21 @@ export function HadithDetailScreen({
               <Text style={styles.shareLabel}>Share</Text>
             </Pressable>
           </View>
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel="Share hadith as an image"
+            onPress={() => {
+              setFeedback(null);
+              setImageShareVisible(true);
+            }}
+            style={({ pressed }) => [
+              styles.imageShareButton,
+              pressed && styles.actionPressed,
+            ]}
+          >
+            <AppIcon name="image" size={17} color={colors.green} />
+            <Text style={styles.copyLabel}>Share as image</Text>
+          </Pressable>
           {feedback ? (
             <View
               accessibilityLiveRegion="polite"
@@ -302,6 +319,30 @@ export function HadithDetailScreen({
           />
         </Pressable>
       </View>
+      {imageShareVisible ? (
+        <HadithImageShareModal
+          visible
+          book={book}
+          edition={edition}
+          hadith={hadith}
+          onClose={() => setImageShareVisible(false)}
+          onShared={() =>
+            setFeedback({
+              status: 'success',
+              message: 'Hadith image is ready to share.',
+            })
+          }
+          onError={(cause) =>
+            setFeedback({
+              status: 'error',
+              message:
+                cause instanceof Error
+                  ? `Could not share hadith image: ${cause.message}`
+                  : 'Could not share hadith image.',
+            })
+          }
+        />
+      ) : null}
     </View>
   );
 }
@@ -429,6 +470,18 @@ function createStyles(colors: ThemeColors) {
       alignItems: 'center',
       justifyContent: 'center',
       gap: 8,
+      borderRadius: 12,
+      borderWidth: 1,
+      borderColor: colors.line,
+      backgroundColor: colors.soft,
+    },
+    imageShareButton: {
+      minHeight: 48,
+      flexDirection: 'row',
+      alignItems: 'center',
+      justifyContent: 'center',
+      gap: 8,
+      marginTop: 9,
       borderRadius: 12,
       borderWidth: 1,
       borderColor: colors.line,

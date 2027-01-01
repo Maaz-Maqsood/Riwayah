@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
 import { AppText as Text } from './AppText';
 import { AppIcon } from './AppIcon';
+import { HadithImageShareModal } from './HadithImageShareModal';
 import { copyTextToClipboard } from '../services/copyTextToClipboard';
 import { shareHadithText } from '../services/shareHadithText';
 import { useTheme, type ThemeColors } from '../theme';
@@ -15,6 +16,7 @@ export function UniversalHadithResultCard({
   result: UniversalHadithResult;
 }) {
   const [expanded, setExpanded] = useState(false);
+  const [imageShareVisible, setImageShareVisible] = useState(false);
   const [feedback, setFeedback] = useState<{
     status: 'success' | 'error';
     message: string;
@@ -156,6 +158,20 @@ export function UniversalHadithResultCard({
           >
             <AppIcon name="share" size={14} color={colors.green} />
           </Pressable>
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel="Share hadith as an image"
+            onPress={() => {
+              setFeedback(null);
+              setImageShareVisible(true);
+            }}
+            style={({ pressed }) => [
+              styles.actionButton,
+              pressed && styles.readButtonPressed,
+            ]}
+          >
+            <AppIcon name="image" size={15} color={colors.green} />
+          </Pressable>
         </View>
       </View>
       {feedback ? (
@@ -180,6 +196,30 @@ export function UniversalHadithResultCard({
             {feedback.message}
           </Text>
         </View>
+      ) : null}
+      {imageShareVisible ? (
+        <HadithImageShareModal
+          visible
+          book={result.book}
+          edition={result.edition}
+          hadith={result.hadith}
+          onClose={() => setImageShareVisible(false)}
+          onShared={() =>
+            setFeedback({
+              status: 'success',
+              message: 'Hadith image is ready to share.',
+            })
+          }
+          onError={(cause) =>
+            setFeedback({
+              status: 'error',
+              message:
+                cause instanceof Error
+                  ? `Could not share hadith image: ${cause.message}`
+                  : 'Could not share hadith image.',
+            })
+          }
+        />
       ) : null}
     </View>
   );
