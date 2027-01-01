@@ -47,11 +47,11 @@ export function ChapterRow({
 function createStyles(colors: ThemeColors) {
   return StyleSheet.create({
     card: {
-      minHeight: 75,
+      minHeight: 80,
       flexDirection: 'row',
       alignItems: 'center',
-      paddingHorizontal: 12,
-      paddingVertical: 11,
+      paddingHorizontal: 16,
+      paddingVertical: 12,
       borderRadius: 15,
       borderWidth: 1,
       borderColor: colors.line,
@@ -72,10 +72,10 @@ function createStyles(colors: ThemeColors) {
     name: {
       color: colors.ink,
       fontWeight: '700',
-      fontSize: 13,
-      lineHeight: 19,
+      fontSize: 14,
+      lineHeight: 20,
     },
-    range: { color: colors.muted, fontSize: 9, marginTop: 4 },
+    range: { color: colors.muted, fontSize: 11, marginTop: 4 },
     count: {
       minWidth: 28,
       paddingHorizontal: 5,
@@ -84,6 +84,6 @@ function createStyles(colors: ThemeColors) {
       borderRadius: 8,
       backgroundColor: colors.soft,
     },
-    countText: { color: colors.green, fontSize: 9, fontWeight: '700' },
+    countText: { color: colors.green, fontSize: 10, fontWeight: '700' },
   });
 }

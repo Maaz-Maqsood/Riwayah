@@ -101,11 +101,11 @@ function createStyles(colors: ThemeColors) {
       borderWidth: 1,
       borderColor: colors.line,
     },
-    cardContent: { padding: 15 },
+    cardContent: { padding: 16 },
     pressed: { opacity: 0.75 },
     book: {
       color: colors.green,
-      fontSize: 10,
+      fontSize: 12,
       fontWeight: '800',
       marginBottom: 8,
     },
@@ -132,7 +132,7 @@ function createStyles(colors: ThemeColors) {
       flexDirection: 'row',
       justifyContent: 'space-between',
     },
-    reference: { color: colors.muted, fontSize: 8, fontWeight: '700' },
+    reference: { color: colors.muted, fontSize: 10, fontWeight: '700' },
     open: {
       flexDirection: 'row',
       alignItems: 'center',
@@ -140,12 +140,12 @@ function createStyles(colors: ThemeColors) {
     },
     openText: {
       color: colors.green,
-      fontSize: 8,
+      fontSize: 10,
       fontWeight: '800',
       letterSpacing: 0.8,
     },
     organizationRow: {
-      minHeight: 40,
+      minHeight: 48,
       flexDirection: 'row',
       alignItems: 'center',
       gap: 8,
@@ -174,17 +174,17 @@ function createStyles(colors: ThemeColors) {
     folderBadgeText: {
       flexShrink: 1,
       color: colors.green,
-      fontSize: 8,
+      fontSize: 10,
       fontWeight: '700',
     },
-    unfiled: { color: colors.muted, fontSize: 9 },
+    unfiled: { color: colors.muted, fontSize: 11 },
     organizeButton: {
+      minHeight: 44,
       flexDirection: 'row',
       alignItems: 'center',
       gap: 4,
-      paddingVertical: 8,
-      paddingLeft: 5,
+      paddingHorizontal: 8,
     },
-    organizeText: { color: colors.green, fontSize: 9, fontWeight: '700' },
+    organizeText: { color: colors.green, fontSize: 11, fontWeight: '700' },
   });
 }

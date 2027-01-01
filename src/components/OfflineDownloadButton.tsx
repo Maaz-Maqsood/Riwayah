@@ -56,7 +56,7 @@ export function OfflineDownloadButton({
 function createStyles(colors: ThemeColors) {
   return StyleSheet.create({
     button: {
-      minHeight: 36,
+      minHeight: 48,
       flexDirection: 'row',
       alignItems: 'center',
       justifyContent: 'center',
@@ -73,6 +73,6 @@ function createStyles(colors: ThemeColors) {
       backgroundColor: colors.paleGreen,
     },
     pressed: { opacity: 0.72 },
-    label: { color: colors.green, fontSize: 9, fontWeight: '800' },
+    label: { color: colors.green, fontSize: 10, fontWeight: '800' },
   });
 }

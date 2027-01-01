@@ -132,8 +132,7 @@ export function ReaderScreen({
 
       {loading ? (
         <LoadingPanel
-          label="Preparing your book…"
-          hint="The complete edition is downloaded once when opened."
+          label="Loading your book…"
         />
       ) : error ? (
         <NoticePanel
@@ -262,88 +261,104 @@ export function ReaderScreen({
 
 function createStyles(colors: ThemeColors) {
   return StyleSheet.create({
-  readerContent: { flex: 1 },
-  readerHeading: {
-    minHeight: 66,
-    paddingHorizontal: 17,
-    flexDirection: 'row',
-    alignItems: 'center',
-    borderBottomWidth: 1,
-    borderBottomColor: colors.line,
-  },
-  readerTitleWrap: { flex: 1 },
-  readerEyebrow: {
-    color: colors.green,
-    fontSize: 8,
-    fontWeight: '800',
-    letterSpacing: 1.4,
-  },
-  readerTitle: { color: colors.ink, fontSize: 15, fontWeight: '700', marginTop: 3 },
-  readerCount: {
-    minWidth: 45,
-    alignItems: 'center',
-    paddingHorizontal: 8,
-    paddingVertical: 7,
-    backgroundColor: colors.paleGreen,
-    borderRadius: 9,
-  },
-  readerCountText: { color: colors.green, fontSize: 11, fontWeight: '800' },
-  offlineError: {
-    color: colors.error,
-    fontSize: 10,
-    lineHeight: 15,
-    paddingHorizontal: 18,
-    paddingVertical: 8,
-  },
-  chapterHeading: {
-    paddingHorizontal: 20,
-    paddingTop: 20,
-    paddingBottom: 13,
-  },
-  chapterEyebrow: {
-    color: colors.green,
-    fontSize: 8,
-    fontWeight: '800',
-    letterSpacing: 1.7,
-  },
-  chapterTitle: {
-    color: colors.ink,
-    fontSize: 24,
-    fontWeight: '700',
-    marginTop: 5,
-    letterSpacing: -0.5,
-  },
-  chapterSubtitle: { color: colors.muted, fontSize: 11, marginTop: 5 },
-  chapterList: { paddingHorizontal: 16, paddingBottom: 20, gap: 9 },
-  readingHeading: {
-    paddingHorizontal: 18,
-    paddingVertical: 9,
-    backgroundColor: colors.soft,
-    borderBottomWidth: 1,
-    borderBottomColor: colors.line,
-  },
-  readingTitle: { color: colors.ink, fontSize: 15, fontWeight: '700', marginTop: 4 },
-  readingMeta: { color: colors.muted, fontSize: 9, marginTop: 4 },
-  hadithList: { paddingHorizontal: 15, paddingTop: 12, paddingBottom: 18 },
-  emptyResults: { alignItems: 'center', paddingTop: 55, paddingHorizontal: 24 },
-  emptyResultsTitle: {
-    color: colors.ink,
-    fontSize: 16,
-    fontWeight: '700',
-    marginBottom: 6,
-  },
-  emptyReader: {
-    flex: 1,
-    alignItems: 'center',
-    justifyContent: 'center',
-    padding: 28,
-  },
-  emptyReaderTitle: {
-    color: colors.ink,
-    fontSize: 18,
-    fontWeight: '700',
-    marginBottom: 6,
-  },
-  messageBody: { color: colors.muted, fontSize: 12, lineHeight: 18 },
+    readerContent: { flex: 1 },
+    readerHeading: {
+      minHeight: 72,
+      paddingHorizontal: 16,
+      flexDirection: 'row',
+      alignItems: 'center',
+      borderBottomWidth: 1,
+      borderBottomColor: colors.line,
+      backgroundColor: colors.white,
+    },
+    readerTitleWrap: { flex: 1 },
+    readerEyebrow: {
+      color: colors.green,
+      fontSize: 9,
+      fontWeight: '800',
+      letterSpacing: 1.4,
+    },
+    readerTitle: {
+      color: colors.ink,
+      fontSize: 16,
+      fontWeight: '700',
+      marginTop: 4,
+    },
+    readerCount: {
+      minWidth: 48,
+      minHeight: 44,
+      alignItems: 'center',
+      justifyContent: 'center',
+      paddingHorizontal: 8,
+      paddingVertical: 6,
+      backgroundColor: colors.paleGreen,
+      borderRadius: 12,
+    },
+    readerCountText: { color: colors.green, fontSize: 12, fontWeight: '800' },
+    offlineError: {
+      color: colors.error,
+      fontSize: 12,
+      lineHeight: 18,
+      paddingHorizontal: 16,
+      paddingVertical: 8,
+    },
+    chapterHeading: {
+      paddingHorizontal: 16,
+      paddingTop: 24,
+      paddingBottom: 16,
+    },
+    chapterEyebrow: {
+      color: colors.green,
+      fontSize: 9,
+      fontWeight: '800',
+      letterSpacing: 1.6,
+    },
+    chapterTitle: {
+      color: colors.ink,
+      fontSize: 26,
+      fontWeight: '700',
+      marginTop: 6,
+      letterSpacing: -0.5,
+    },
+    chapterSubtitle: { color: colors.muted, fontSize: 12, marginTop: 6 },
+    chapterList: { paddingHorizontal: 16, paddingBottom: 24, gap: 8 },
+    readingHeading: {
+      marginHorizontal: 16,
+      marginTop: 16,
+      marginBottom: 4,
+      paddingHorizontal: 16,
+      paddingVertical: 14,
+      backgroundColor: colors.white,
+      borderWidth: 1,
+      borderColor: colors.line,
+      borderRadius: 16,
+    },
+    readingTitle: {
+      color: colors.ink,
+      fontSize: 17,
+      fontWeight: '700',
+    },
+    readingMeta: { color: colors.muted, fontSize: 11, marginTop: 6 },
+    hadithList: { paddingHorizontal: 16, paddingTop: 8, paddingBottom: 24 },
+    emptyResults: { alignItems: 'center', paddingTop: 48, paddingHorizontal: 24 },
+    emptyResultsTitle: {
+      color: colors.ink,
+      fontSize: 16,
+      fontWeight: '700',
+      marginBottom: 6,
+    },
+    emptyReader: {
+      flex: 1,
+      alignItems: 'center',
+      justifyContent: 'center',
+      padding: 28,
+    },
+    emptyReaderTitle: {
+      color: colors.ink,
+      fontSize: 20,
+      fontWeight: '700',
+      marginBottom: 8,
+    },
+    messageBody: { color: colors.muted, fontSize: 13, lineHeight: 20 },
   });
 }

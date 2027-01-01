@@ -505,8 +505,8 @@ function PreferenceSwitch({
 function createStyles(colors: ThemeColors) {
   return StyleSheet.create({
     button: {
-      width: 38,
-      height: 38,
+      width: 44,
+      height: 44,
       alignItems: 'center',
       justifyContent: 'center',
       borderRadius: 13,
@@ -538,8 +538,8 @@ function createStyles(colors: ThemeColors) {
       borderBottomColor: colors.line,
     },
     fontBackButton: {
-      width: 38,
-      height: 38,
+      width: 44,
+      height: 44,
       alignItems: 'center',
       justifyContent: 'center',
       borderRadius: 13,
@@ -550,14 +550,14 @@ function createStyles(colors: ThemeColors) {
     },
     eyebrow: {
       color: colors.green,
-      fontSize: 8,
+      fontSize: 10,
       fontWeight: '800',
       letterSpacing: 1.7,
     },
-    title: { color: colors.ink, fontSize: 23, fontWeight: '700', marginTop: 3 },
+    title: { color: colors.ink, fontSize: 24, fontWeight: '700', marginTop: 4 },
     closeButton: {
-      width: 38,
-      height: 38,
+      width: 44,
+      height: 44,
       alignItems: 'center',
       justifyContent: 'center',
       borderRadius: 13,
@@ -584,18 +584,18 @@ function createStyles(colors: ThemeColors) {
     settingsPageCopy: { flex: 1 },
     settingsPageTitle: {
       color: colors.ink,
-      fontSize: 13,
+      fontSize: 15,
       fontWeight: '700',
     },
     settingsPageDescription: {
       color: colors.muted,
-      fontSize: 10,
-      lineHeight: 15,
+      fontSize: 12,
+      lineHeight: 18,
       marginTop: 3,
     },
     settingsPageSummary: {
       color: colors.green,
-      fontSize: 9,
+      fontSize: 11,
       fontWeight: '700',
       marginTop: 7,
     },
@@ -608,8 +608,8 @@ function createStyles(colors: ThemeColors) {
     sectionTitle: { color: colors.ink, fontSize: 15, fontWeight: '700' },
     sectionDescription: {
       color: colors.muted,
-      fontSize: 11,
-      lineHeight: 16,
+      fontSize: 13,
+      lineHeight: 20,
       marginTop: 4,
       marginBottom: 13,
     },
@@ -659,7 +659,7 @@ function createStyles(colors: ThemeColors) {
       justifyContent: 'center',
       borderRadius: 9,
     },
-    themeLabel: { color: colors.muted, fontSize: 10, marginTop: 5 },
+    themeLabel: { color: colors.muted, fontSize: 11, marginTop: 5 },
     themeLabelSelected: { color: colors.ink, fontWeight: '700' },
     fontOptions: {
       flexDirection: 'row',
@@ -669,7 +669,7 @@ function createStyles(colors: ThemeColors) {
     fontLanguage: { marginTop: 13 },
     fontLanguageLabel: {
       color: colors.ink,
-      fontSize: 11,
+      fontSize: 12,
       fontWeight: '700',
       marginBottom: 7,
     },
@@ -689,7 +689,7 @@ function createStyles(colors: ThemeColors) {
       borderColor: colors.green,
       backgroundColor: colors.paleGreen,
     },
-    fontFamilyName: { color: colors.muted, fontSize: 9, fontWeight: '600' },
+    fontFamilyName: { color: colors.muted, fontSize: 11, fontWeight: '600' },
     fontFamilyNameSelected: { color: colors.green, fontWeight: '800' },
     fontFamilyPreview: {
       color: colors.ink,
@@ -699,7 +699,7 @@ function createStyles(colors: ThemeColors) {
     },
     fontChoice: {
       flex: 1,
-      minHeight: 42,
+      minHeight: 44,
       alignItems: 'center',
       justifyContent: 'center',
       borderRadius: 11,
@@ -711,11 +711,11 @@ function createStyles(colors: ThemeColors) {
       borderColor: colors.green,
       backgroundColor: colors.paleGreen,
     },
-    fontChoiceLabel: { color: colors.muted, fontSize: 12, fontWeight: '600' },
+    fontChoiceLabel: { color: colors.muted, fontSize: 13, fontWeight: '600' },
     fontChoiceLabelSelected: { color: colors.green, fontWeight: '800' },
     previewLabel: {
       color: colors.green,
-      fontSize: 8,
+      fontSize: 10,
       fontWeight: '800',
       letterSpacing: 1.3,
       marginTop: 17,
@@ -729,11 +729,11 @@ function createStyles(colors: ThemeColors) {
       minHeight: 55,
     },
     switchCopy: { flex: 1 },
-    switchTitle: { color: colors.ink, fontSize: 12, fontWeight: '700' },
+    switchTitle: { color: colors.ink, fontSize: 14, fontWeight: '700' },
     switchDescription: {
       color: colors.muted,
-      fontSize: 10,
-      lineHeight: 15,
+      fontSize: 12,
+      lineHeight: 18,
       marginTop: 3,
     },
     settingDivider: { height: 1, backgroundColor: colors.line, marginVertical: 9 },
@@ -746,6 +746,6 @@ function createStyles(colors: ThemeColors) {
       borderRadius: 12,
       backgroundColor: colors.white,
     },
-    errorText: { flex: 1, color: colors.error, fontSize: 10, lineHeight: 15 },
+    errorText: { flex: 1, color: colors.error, fontSize: 12, lineHeight: 18 },
   });
 }

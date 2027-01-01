@@ -21,7 +21,7 @@ export function AppRoot() {
   if (!fontsLoaded) {
     return (
       <View style={styles.loading}>
-        <ActivityIndicator color="#8BD4A9" />
+        <ActivityIndicator color="#D8BA73" />
       </View>
     );
   }
@@ -38,6 +38,6 @@ const styles = StyleSheet.create({
     flex: 1,
     alignItems: 'center',
     justifyContent: 'center',
-    backgroundColor: '#0A1410',
+    backgroundColor: '#101012',
   },
 });

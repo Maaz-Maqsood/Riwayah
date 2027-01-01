@@ -26,6 +26,7 @@ export type ThemeColors = {
   muted: string;
   green: string;
   greenDark: string;
+  onGreen: string;
   paleGreen: string;
   gold: string;
   paper: string;
@@ -61,11 +62,12 @@ export const themeOptions: ThemeOption[] = [
     dark: false,
     colors: {
       ink: '#172B20',
-      muted: '#78877B',
+      muted: '#5D6C61',
       green: '#176B4B',
       greenDark: '#124F38',
+      onGreen: '#FFFFFF',
       paleGreen: '#E0EEE5',
-      gold: '#B68B45',
+      gold: '#76541F',
       paper: '#F5F8F3',
       white: '#FFFFFF',
       line: '#DFE8DF',
@@ -84,6 +86,7 @@ export const themeOptions: ThemeOption[] = [
       muted: '#A0AEC2',
       green: '#91B9E8',
       greenDark: '#203A5B',
+      onGreen: '#FFFFFF',
       paleGreen: '#233B59',
       gold: '#E7C77B',
       paper: '#0D1728',
@@ -101,11 +104,12 @@ export const themeOptions: ThemeOption[] = [
     dark: false,
     colors: {
       ink: '#30271F',
-      muted: '#80766A',
+      muted: '#6B6257',
       green: '#87613D',
       greenDark: '#62452D',
+      onGreen: '#FFFFFF',
       paleGreen: '#EDE2D0',
-      gold: '#B68B45',
+      gold: '#76541F',
       paper: '#F5EEDF',
       white: '#FFFCF5',
       line: '#E6DAC7',
@@ -124,6 +128,7 @@ export const themeOptions: ThemeOption[] = [
       muted: '#B5A8C0',
       green: '#C5A0E2',
       greenDark: '#50335F',
+      onGreen: '#FFFFFF',
       paleGreen: '#3D2C49',
       gold: '#E8C882',
       paper: '#191320',
@@ -144,6 +149,7 @@ export const themeOptions: ThemeOption[] = [
       muted: '#AAA69C',
       green: '#D8BA73',
       greenDark: '#574522',
+      onGreen: '#FFFFFF',
       paleGreen: '#3A3020',
       gold: '#E5C477',
       paper: '#101012',
@@ -161,11 +167,12 @@ export const themeOptions: ThemeOption[] = [
     dark: false,
     colors: {
       ink: '#16302F',
-      muted: '#718987',
+      muted: '#576D69',
       green: '#147C78',
       greenDark: '#105D59',
+      onGreen: '#FFFFFF',
       paleGreen: '#D9EFEB',
-      gold: '#B68B45',
+      gold: '#76541F',
       paper: '#F0F8F6',
       white: '#FFFFFF',
       line: '#DCEAE6',
@@ -184,6 +191,7 @@ export const themeOptions: ThemeOption[] = [
       muted: '#000000',
       green: '#000000',
       greenDark: '#000000',
+      onGreen: '#FFFFFF',
       paleGreen: '#FFFFFF',
       gold: '#000000',
       paper: '#FFFFFF',
@@ -454,8 +462,13 @@ export function ThemeProvider({ children }: PropsWithChildren) {
 
   if (!ready) {
     return (
-      <View style={[styles.themeLoading, { backgroundColor: selectedTheme.colors.paper }]}>
-        <ActivityIndicator color={selectedTheme.colors.green} />
+      <View
+        style={[
+          styles.themeLoading,
+          { backgroundColor: selectedTheme.colors.paper },
+        ]}
+      >
+        <ActivityIndicator color={selectedTheme.colors.gold} />
       </View>
     );
   }

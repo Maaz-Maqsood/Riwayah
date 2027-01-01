@@ -46,16 +46,16 @@ export function OfflineBookRow({
 function createStyles(colors: ThemeColors) {
   return StyleSheet.create({
     card: {
-      minHeight: 72,
+      minHeight: 84,
       flexDirection: 'row',
       alignItems: 'center',
-      paddingHorizontal: 13,
-      paddingVertical: 11,
+      paddingHorizontal: 16,
+      paddingVertical: 13,
       borderRadius: 16,
       borderWidth: 1,
       borderColor: colors.line,
       backgroundColor: colors.white,
-      marginBottom: 9,
+      marginBottom: 8,
     },
     bookIcon: {
       width: 40,
@@ -67,7 +67,7 @@ function createStyles(colors: ThemeColors) {
       marginRight: 11,
     },
     details: { flex: 1 },
-    name: { color: colors.ink, fontSize: 13, fontWeight: '700' },
-    meta: { color: colors.muted, fontSize: 9, marginTop: 5 },
+    name: { color: colors.ink, fontSize: 15, fontWeight: '700' },
+    meta: { color: colors.muted, fontSize: 11, marginTop: 5 },
   });
 }

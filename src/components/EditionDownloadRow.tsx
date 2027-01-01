@@ -1,6 +1,10 @@
 import { useMemo } from 'react';
 import {
-  ActivityIndicator, Pressable, StyleSheet, View } from 'react-native';
+  ActivityIndicator,
+  Pressable,
+  StyleSheet,
+  View,
+} from 'react-native';
 import { AppText as Text } from './AppText';
 import { AppIcon } from './AppIcon';
 import { useTheme, type ThemeColors } from '../theme';
@@ -32,7 +36,7 @@ export function EditionDownloadRow({
     <View style={styles.card}>
       <View style={styles.row}>
         <View style={styles.details}>
-          <Text numberOfLines={1} style={styles.bookName}>
+          <Text numberOfLines={2} style={styles.bookName}>
             {book.name}
           </Text>
           <Text numberOfLines={1} style={styles.editionName}>
@@ -63,9 +67,9 @@ export function EditionDownloadRow({
             ]}
           >
             {downloading ? (
-              <ActivityIndicator size="small" color={colors.white} />
+              <ActivityIndicator size="small" color={colors.onGreen} />
             ) : (
-              <AppIcon name="download" size={14} color={colors.white} />
+              <AppIcon name="download" size={14} color={colors.onGreen} />
             )}
             <Text style={styles.downloadLabel}>
               {downloading ? 'SAVING' : 'DOWNLOAD'}
@@ -91,10 +95,10 @@ function createStyles(colors: ThemeColors) {
     },
     row: { flexDirection: 'row', alignItems: 'center', gap: 8 },
     details: { flex: 1 },
-    bookName: { color: colors.ink, fontSize: 12, fontWeight: '700' },
-    editionName: { color: colors.muted, fontSize: 9, marginTop: 4 },
+    bookName: { color: colors.ink, fontSize: 14, fontWeight: '700' },
+    editionName: { color: colors.muted, fontSize: 11, marginTop: 5 },
     openButton: {
-      minHeight: 34,
+      minHeight: 44,
       flexDirection: 'row',
       alignItems: 'center',
       justifyContent: 'center',
@@ -103,20 +107,20 @@ function createStyles(colors: ThemeColors) {
       borderRadius: 10,
       backgroundColor: colors.paleGreen,
     },
-    openLabel: { color: colors.green, fontSize: 8, fontWeight: '800' },
+    openLabel: { color: colors.green, fontSize: 10, fontWeight: '800' },
     downloadButton: {
-      minHeight: 34,
+      minHeight: 44,
       flexDirection: 'row',
       alignItems: 'center',
       justifyContent: 'center',
       gap: 5,
       paddingHorizontal: 9,
       borderRadius: 10,
-      backgroundColor: colors.green,
+      backgroundColor: colors.greenDark,
     },
     buttonDisabled: { opacity: 0.6 },
     buttonPressed: { opacity: 0.76 },
-    downloadLabel: { color: colors.white, fontSize: 8, fontWeight: '800' },
-    error: { color: colors.error, fontSize: 9, lineHeight: 14, marginTop: 8 },
+    downloadLabel: { color: colors.onGreen, fontSize: 10, fontWeight: '800' },
+    error: { color: colors.error, fontSize: 11, lineHeight: 16, marginTop: 8 },
   });
 }

@@ -73,8 +73,8 @@ export function TopBar({
 function createStyles(colors: ThemeColors, showBack: boolean) {
   return StyleSheet.create({
     topBar: {
-      height: 68,
-      paddingHorizontal: 14,
+      height: 72,
+      paddingHorizontal: 12,
       flexDirection: 'row',
       alignItems: 'center',
       backgroundColor: colors.paper,
@@ -82,20 +82,20 @@ function createStyles(colors: ThemeColors, showBack: boolean) {
       borderBottomColor: colors.line,
     },
     backButton: {
-      width: 36,
-      height: 38,
+      width: 44,
+      height: 44,
       alignItems: 'center',
       justifyContent: 'center',
       borderRadius: 13,
       borderWidth: 1,
       borderColor: colors.line,
       backgroundColor: colors.white,
-      marginRight: 7,
+      marginRight: 4,
     },
     backButtonPressed: { opacity: 0.72 },
     brandMark: {
-      width: 40,
-      height: 40,
+      width: 36,
+      height: 36,
       borderRadius: 14,
       backgroundColor: colors.greenDark,
       justifyContent: 'center',
@@ -106,14 +106,14 @@ function createStyles(colors: ThemeColors, showBack: boolean) {
       shadowRadius: 8,
       elevation: 3,
     },
-    brandCopy: { marginLeft: showBack ? 8 : 10 },
+    brandCopy: { marginLeft: showBack ? 6 : 10, flexShrink: 1 },
     brandName: {
       color: colors.ink,
-      fontSize: 13,
+      fontSize: 12,
       fontWeight: '800',
-      letterSpacing: 2.5,
+      letterSpacing: 2,
     },
-    brandSub: { color: colors.muted, fontSize: 9, marginTop: 2 },
-    actions: { marginLeft: 'auto', flexDirection: 'row', gap: 7 },
+    brandSub: { color: colors.muted, fontSize: 10, marginTop: 3 },
+    actions: { marginLeft: 'auto', flexDirection: 'row', gap: 6 },
   });
 }

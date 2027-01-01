@@ -127,7 +127,7 @@ function getLanguageFont(
 function createStyles(colors: ThemeColors) {
   return StyleSheet.create({
     trigger: {
-      height: 38,
+      minHeight: 44,
       minWidth: 64,
       flexDirection: 'row',
       alignItems: 'center',
@@ -141,7 +141,7 @@ function createStyles(colors: ThemeColors) {
     },
     triggerText: {
       color: colors.ink,
-      fontSize: 10,
+      fontSize: 11,
       fontWeight: '800',
       letterSpacing: 0.6,
     },
@@ -167,15 +167,15 @@ function createStyles(colors: ThemeColors) {
     },
     eyebrow: {
       color: colors.green,
-      fontSize: 9,
+      fontSize: 11,
       fontWeight: '800',
       letterSpacing: 1.7,
     },
-    title: { color: colors.ink, fontSize: 23, fontWeight: '700', marginTop: 6 },
-    description: { color: colors.muted, fontSize: 12, marginTop: 5 },
-    options: { marginTop: 18, gap: 8 },
+    title: { color: colors.ink, fontSize: 24, fontWeight: '700', marginTop: 8 },
+    description: { color: colors.muted, fontSize: 13, marginTop: 6 },
+    options: { marginTop: 20, gap: 8 },
     option: {
-      minHeight: 62,
+      minHeight: 68,
       paddingHorizontal: 14,
       paddingVertical: 9,
       flexDirection: 'row',
@@ -192,7 +192,7 @@ function createStyles(colors: ThemeColors) {
     urdu: { fontFamily: 'Beaconhouse Nastaliq', fontSize: 21, lineHeight: 30 },
     arabic: { fontSize: 22, lineHeight: 32 },
     hindi: { fontSize: 18, lineHeight: 28 },
-    englishLabel: { color: colors.muted, fontSize: 9, marginTop: 2 },
+    englishLabel: { color: colors.muted, fontSize: 11, marginTop: 3 },
     radio: {
       width: 19,
       height: 19,
@@ -211,9 +211,9 @@ function createStyles(colors: ThemeColors) {
     },
     footer: {
       color: colors.muted,
-      fontSize: 9,
-      lineHeight: 14,
-      marginTop: 17,
+      fontSize: 11,
+      lineHeight: 16,
+      marginTop: 20,
       textAlign: 'center',
     },
   });

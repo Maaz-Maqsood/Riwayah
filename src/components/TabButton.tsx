@@ -60,9 +60,10 @@ function createStyles(colors: ThemeColors) {
   return StyleSheet.create({
     tabButton: {
       width: '20%',
+      minHeight: 48,
       alignItems: 'center',
       justifyContent: 'center',
-      gap: 3,
+      gap: 4,
     },
     glyphWrap: { height: 25, justifyContent: 'center' },
     glyphWrapActive: {
@@ -72,7 +73,7 @@ function createStyles(colors: ThemeColors) {
       borderRadius: 11,
       backgroundColor: colors.paleGreen,
     },
-    label: { color: colors.muted, fontSize: 9, fontWeight: '600' },
+    label: { color: colors.muted, fontSize: 10, fontWeight: '600' },
     labelActive: { color: colors.green, fontWeight: '800' },
     badge: {
       position: 'absolute',
@@ -82,10 +83,10 @@ function createStyles(colors: ThemeColors) {
       height: 14,
       paddingHorizontal: 3,
       borderRadius: 7,
-      backgroundColor: colors.green,
+      backgroundColor: colors.greenDark,
       alignItems: 'center',
       justifyContent: 'center',
     },
-    badgeText: { color: colors.white, fontSize: 8, fontWeight: '800' },
+    badgeText: { color: colors.onGreen, fontSize: 9, fontWeight: '800' },
   });
 }

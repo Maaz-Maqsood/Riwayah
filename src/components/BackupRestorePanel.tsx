@@ -93,7 +93,7 @@ export function BackupRestorePanel({
           pressed && styles.actionPressed,
         ]}
       >
-        <AppIcon name="download" size={17} color="#FFFFFF" />
+        <AppIcon name="download" size={17} color={colors.onGreen} />
         <Text style={styles.primaryActionText}>
           {busy === 'backup' ? 'Preparing backup…' : 'Create backup'}
         </Text>
@@ -175,8 +175,8 @@ function createStyles(colors: ThemeColors) {
       justifyContent: 'center',
       gap: 9,
       borderRadius: 13,
-      backgroundColor: colors.green,
-      marginBottom: 9,
+      backgroundColor: colors.greenDark,
+      marginBottom: 10,
     },
     secondaryAction: {
       backgroundColor: colors.white,
@@ -185,10 +185,14 @@ function createStyles(colors: ThemeColors) {
     },
     actionDisabled: { opacity: 0.55 },
     actionPressed: { opacity: 0.75 },
-    primaryActionText: { color: '#FFFFFF', fontSize: 11, fontWeight: '700' },
+    primaryActionText: {
+      color: colors.onGreen,
+      fontSize: 12,
+      fontWeight: '700',
+    },
     secondaryActionText: {
       color: colors.green,
-      fontSize: 11,
+      fontSize: 12,
       fontWeight: '700',
     },
     feedback: {
@@ -201,7 +205,12 @@ function createStyles(colors: ThemeColors) {
       backgroundColor: colors.paleGreen,
     },
     feedbackError: { backgroundColor: colors.soft },
-    feedbackText: { flex: 1, color: colors.green, fontSize: 10, lineHeight: 15 },
+    feedbackText: {
+      flex: 1,
+      color: colors.green,
+      fontSize: 12,
+      lineHeight: 18,
+    },
     feedbackErrorText: { color: colors.error },
   });
 }

@@ -44,13 +44,13 @@ export function SavedHadithFolderCard({
 function createStyles(colors: ThemeColors) {
   return StyleSheet.create({
     card: {
-      minHeight: 82,
+      minHeight: 88,
       borderRadius: 16,
       backgroundColor: colors.white,
       borderWidth: 1,
       borderColor: colors.line,
-      paddingHorizontal: 13,
-      paddingVertical: 13,
+      paddingHorizontal: 16,
+      paddingVertical: 14,
       flexDirection: 'row',
       alignItems: 'center',
     },
@@ -64,7 +64,7 @@ function createStyles(colors: ThemeColors) {
       marginRight: 12,
     },
     details: { flex: 1 },
-    name: { color: colors.ink, fontSize: 14, fontWeight: '700' },
-    meta: { color: colors.muted, fontSize: 10, marginTop: 5 },
+    name: { color: colors.ink, fontSize: 15, fontWeight: '700' },
+    meta: { color: colors.muted, fontSize: 11, marginTop: 5 },
   });
 }

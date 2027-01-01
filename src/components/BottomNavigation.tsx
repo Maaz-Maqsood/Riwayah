@@ -51,7 +51,7 @@ export function BottomNavigation({
 function createStyles(colors: ThemeColors) {
   return StyleSheet.create({
     bottomBar: {
-      height: 68,
+      height: 72,
       marginHorizontal: 12,
       marginBottom: 8,
       flexDirection: 'row',

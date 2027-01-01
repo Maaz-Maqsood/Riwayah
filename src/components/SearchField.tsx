@@ -62,7 +62,7 @@ export function SearchField({
         style={[
           styles.searchInput,
           englishFont ? { fontFamily: englishFont } : undefined,
-          { fontSize: (13 * readerFontSize) / 16 },
+          { fontSize: (14 * readerFontSize) / 16 },
         ]}
       />
       {value.length > 0 && (
@@ -71,12 +71,12 @@ export function SearchField({
           accessibilityLabel="Clear search"
           onPress={() => onChangeText('')}
           hitSlop={8}
+          style={styles.clearButton}
         >
           <AppIcon
             name="close"
             size={17}
             color={colors.muted}
-            style={styles.clearSearch}
           />
         </Pressable>
       )}
@@ -87,7 +87,7 @@ export function SearchField({
 function createStyles(colors: ThemeColors) {
   return StyleSheet.create({
     searchBox: {
-      height: 46,
+      height: 48,
       marginHorizontal: 16,
       marginBottom: 12,
       paddingHorizontal: 13,
@@ -103,7 +103,7 @@ function createStyles(colors: ThemeColors) {
       backgroundColor: colors.white,
     },
     readerSearchBox: {
-      height: 43,
+      height: 46,
       marginTop: 3,
       paddingHorizontal: 11,
       marginBottom: 0,
@@ -117,9 +117,14 @@ function createStyles(colors: ThemeColors) {
     searchInput: {
       flex: 1,
       color: colors.ink,
-      fontSize: 13,
+      fontSize: 14,
       paddingVertical: 0,
     },
-    clearSearch: { paddingLeft: 8 },
+    clearButton: {
+      width: 44,
+      height: 44,
+      alignItems: 'center',
+      justifyContent: 'center',
+    },
   });
 }

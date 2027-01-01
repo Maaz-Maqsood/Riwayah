@@ -6,8 +6,8 @@ import { useTheme, type ThemeColors } from '../theme';
 import { openSupportEmail, SUPPORT_EMAIL } from '../services/openSupportEmail';
 
 export function ContactPanel() {
-  const { colors, dark } = useTheme();
-  const styles = useMemo(() => createStyles(colors, dark), [colors, dark]);
+  const { colors } = useTheme();
+  const styles = useMemo(() => createStyles(colors), [colors]);
   const [openingEmail, setOpeningEmail] = useState(false);
   const [error, setError] = useState('');
 
@@ -56,7 +56,7 @@ export function ContactPanel() {
           pressed && styles.pressed,
         ]}
       >
-        <AppIcon name="mail" size={16} color={dark ? colors.ink : colors.white} />
+        <AppIcon name="mail" size={16} color={colors.onGreen} />
         <Text style={styles.emailButtonText}>
           {openingEmail ? 'Opening email…' : 'Email support'}
         </Text>
@@ -72,7 +72,7 @@ export function ContactPanel() {
   );
 }
 
-function createStyles(colors: ThemeColors, dark: boolean) {
+function createStyles(colors: ThemeColors) {
   return StyleSheet.create({
     container: {
       alignItems: 'center',
@@ -98,8 +98,8 @@ function createStyles(colors: ThemeColors, dark: boolean) {
       marginTop: 8,
       maxWidth: 300,
       color: colors.muted,
-      fontSize: 12,
-      lineHeight: 18,
+      fontSize: 13,
+      lineHeight: 20,
       textAlign: 'center',
     },
     emailCard: {
@@ -114,7 +114,7 @@ function createStyles(colors: ThemeColors, dark: boolean) {
     },
     emailLabel: {
       color: colors.muted,
-      fontSize: 8,
+      fontSize: 10,
       fontWeight: '800',
       letterSpacing: 1.4,
     },
@@ -126,7 +126,7 @@ function createStyles(colors: ThemeColors, dark: boolean) {
     },
     emailButton: {
       width: '100%',
-      minHeight: 46,
+      minHeight: 48,
       marginTop: 12,
       flexDirection: 'row',
       alignItems: 'center',
@@ -136,8 +136,8 @@ function createStyles(colors: ThemeColors, dark: boolean) {
       backgroundColor: colors.greenDark,
     },
     emailButtonText: {
-      color: dark ? colors.ink : colors.white,
-      fontSize: 11,
+      color: colors.onGreen,
+      fontSize: 12,
       fontWeight: '700',
     },
     pressed: { opacity: 0.75 },

@@ -222,7 +222,7 @@ export function SavedHadithFolderManager({
               style={[
                 styles.input,
                 englishFont ? { fontFamily: englishFont } : undefined,
-                { fontSize: (12 * readerFontSize) / 16 },
+                { fontSize: (14 * readerFontSize) / 16 },
               ]}
             />
             <Pressable
@@ -237,7 +237,7 @@ export function SavedHadithFolderManager({
                 pressed && styles.pressed,
               ]}
             >
-              <AppIcon name="folder-plus" size={17} color={colors.white} />
+              <AppIcon name="folder-plus" size={17} color={colors.onGreen} />
               <Text style={styles.createLabel}>Add</Text>
             </Pressable>
           </View>
@@ -292,7 +292,7 @@ export function SavedHadithFolderManager({
                             <AppIcon
                               name="check"
                               size={12}
-                              color={colors.white}
+                              color={colors.onGreen}
                             />
                           ) : null}
                         </View>
@@ -341,7 +341,7 @@ export function SavedHadithFolderManager({
                 pressed && styles.pressed,
               ]}
             >
-              <AppIcon name="bookmark" size={16} color={colors.white} />
+              <AppIcon name="bookmark" size={16} color={colors.onGreen} />
               <Text style={styles.saveButtonText}>
                 {busy ? 'Saving…' : 'Save hadith'}
               </Text>
@@ -361,7 +361,7 @@ function createStyles(colors: ThemeColors) {
       backgroundColor: 'rgba(0,0,0,0.52)',
     },
     sheet: {
-      maxHeight: '78%',
+      maxHeight: '86%',
       paddingHorizontal: 19,
       paddingTop: 18,
       paddingBottom: 25,
@@ -373,24 +373,24 @@ function createStyles(colors: ThemeColors) {
     },
     header: { flexDirection: 'row', alignItems: 'center', gap: 10 },
     headerIcon: {
-      width: 40,
-      height: 40,
+      width: 44,
+      height: 44,
       alignItems: 'center',
       justifyContent: 'center',
       borderRadius: 13,
       backgroundColor: colors.paleGreen,
     },
     headerCopy: { flex: 1 },
-    title: { color: colors.ink, fontSize: 17, fontWeight: '700' },
+    title: { color: colors.ink, fontSize: 19, fontWeight: '700' },
     subtitle: {
       color: colors.muted,
-      fontSize: 10,
-      lineHeight: 15,
+      fontSize: 12,
+      lineHeight: 18,
       marginTop: 3,
     },
     closeButton: {
-      width: 34,
-      height: 34,
+      width: 44,
+      height: 44,
       alignItems: 'center',
       justifyContent: 'center',
       borderRadius: 11,
@@ -407,32 +407,33 @@ function createStyles(colors: ThemeColors) {
     },
     input: {
       flex: 1,
-      minHeight: 44,
+      minHeight: 48,
       paddingHorizontal: 12,
       borderRadius: 12,
       borderWidth: 1,
       borderColor: colors.line,
       backgroundColor: colors.white,
       color: colors.ink,
-      fontSize: 12,
+      fontSize: 14,
     },
     createButton: {
       minWidth: 80,
+      minHeight: 48,
       paddingHorizontal: 12,
       flexDirection: 'row',
       alignItems: 'center',
       justifyContent: 'center',
       gap: 6,
       borderRadius: 12,
-      backgroundColor: colors.green,
+      backgroundColor: colors.greenDark,
     },
-    createLabel: { color: colors.white, fontSize: 11, fontWeight: '700' },
+    createLabel: { color: colors.onGreen, fontSize: 12, fontWeight: '700' },
     folderList: { marginTop: 12, flexGrow: 0 },
     folderListContent: { gap: 7, paddingBottom: 3 },
     folderRow: { flexDirection: 'row', alignItems: 'center', gap: 8 },
     folderSelect: {
       flex: 1,
-      minHeight: 45,
+      minHeight: 48,
       flexDirection: 'row',
       alignItems: 'center',
       gap: 10,
@@ -449,7 +450,7 @@ function createStyles(colors: ThemeColors) {
     folderName: {
       flex: 1,
       color: colors.ink,
-      fontSize: 12,
+      fontSize: 13,
       fontWeight: '600',
     },
     checkbox: {
@@ -462,12 +463,12 @@ function createStyles(colors: ThemeColors) {
       borderRadius: 6,
     },
     checkboxSelected: {
-      borderColor: colors.green,
-      backgroundColor: colors.green,
+      borderColor: colors.greenDark,
+      backgroundColor: colors.greenDark,
     },
     deleteButton: {
-      width: 38,
-      height: 42,
+      width: 44,
+      height: 44,
       alignItems: 'center',
       justifyContent: 'center',
       borderRadius: 11,
@@ -478,27 +479,27 @@ function createStyles(colors: ThemeColors) {
     empty: {
       paddingVertical: 22,
       color: colors.muted,
-      fontSize: 11,
-      lineHeight: 17,
+      fontSize: 12,
+      lineHeight: 18,
       textAlign: 'center',
     },
     error: {
       marginTop: 10,
       color: colors.error,
-      fontSize: 10,
-      lineHeight: 15,
+      fontSize: 12,
+      lineHeight: 18,
     },
     saveButton: {
-      minHeight: 46,
+      minHeight: 48,
       flexDirection: 'row',
       alignItems: 'center',
       justifyContent: 'center',
       gap: 8,
       marginTop: 12,
       borderRadius: 13,
-      backgroundColor: colors.green,
+      backgroundColor: colors.greenDark,
     },
-    saveButtonText: { color: colors.white, fontSize: 11, fontWeight: '700' },
+    saveButtonText: { color: colors.onGreen, fontSize: 12, fontWeight: '700' },
     disabled: { opacity: 0.55 },
     pressed: { opacity: 0.75 },
   });

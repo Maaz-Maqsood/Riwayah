@@ -188,13 +188,13 @@ export function UniversalHadithResultCard({
 function createStyles(colors: ThemeColors) {
   return StyleSheet.create({
     card: {
-      paddingHorizontal: 15,
-      paddingVertical: 14,
-      borderRadius: 16,
+      paddingHorizontal: 16,
+      paddingVertical: 16,
+      borderRadius: 18,
       borderWidth: 1,
       borderColor: colors.line,
       backgroundColor: colors.white,
-      marginBottom: 9,
+      marginBottom: 10,
     },
     cardHeader: {
       flexDirection: 'row',
@@ -202,15 +202,15 @@ function createStyles(colors: ThemeColors) {
       gap: 10,
     },
     headerCopy: { flex: 1 },
-    bookName: { color: colors.ink, fontSize: 12, fontWeight: '700' },
-    editionName: { color: colors.muted, fontSize: 9, marginTop: 3 },
+    bookName: { color: colors.ink, fontSize: 14, fontWeight: '700' },
+    editionName: { color: colors.muted, fontSize: 11, marginTop: 4 },
     numberBadge: {
       paddingHorizontal: 8,
       paddingVertical: 5,
       borderRadius: 8,
       backgroundColor: colors.paleGreen,
     },
-    numberText: { color: colors.green, fontSize: 9, fontWeight: '800' },
+    numberText: { color: colors.green,     fontSize: 10, fontWeight: '800' },
     hadithText: {
       color: colors.ink,
       marginTop: 12,
@@ -220,7 +220,7 @@ function createStyles(colors: ThemeColors) {
       writingDirection: 'rtl',
     },
     readButton: {
-      minHeight: 34,
+      minHeight: 44,
       flexDirection: 'row',
       alignItems: 'center',
       alignSelf: 'flex-start',
@@ -228,7 +228,7 @@ function createStyles(colors: ThemeColors) {
       marginTop: 7,
     },
     readButtonPressed: { opacity: 0.65 },
-    readButtonText: { color: colors.green, fontSize: 10, fontWeight: '700' },
+    readButtonText: { color: colors.green, fontSize: 12, fontWeight: '700' },
     cardFooter: {
       flexDirection: 'row',
       alignItems: 'center',
@@ -241,8 +241,8 @@ function createStyles(colors: ThemeColors) {
       marginTop: 7,
     },
     actionButton: {
-      width: 32,
-      height: 32,
+      width: 44,
+      height: 44,
       alignItems: 'center',
       justifyContent: 'center',
       borderRadius: 10,
@@ -259,7 +259,7 @@ function createStyles(colors: ThemeColors) {
       backgroundColor: colors.paleGreen,
     },
     feedbackError: { backgroundColor: colors.soft },
-    feedbackText: { flex: 1, color: colors.green, fontSize: 9, lineHeight: 13 },
+    feedbackText: { flex: 1, color: colors.green, fontSize: 11, lineHeight: 17 },
     feedbackTextError: { color: colors.error },
   });
 }

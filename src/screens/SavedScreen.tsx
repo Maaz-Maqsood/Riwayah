@@ -190,10 +190,10 @@ export function SavedScreen({
 
 function createStyles(colors: ThemeColors) {
   return StyleSheet.create({
-    content: { flex: 1, paddingHorizontal: 20, paddingTop: 22 },
+    content: { flex: 1, paddingHorizontal: 16, paddingTop: 24 },
     eyebrow: {
       color: colors.green,
-      fontSize: 8,
+      fontSize: 10,
       fontWeight: '800',
       letterSpacing: 1.8,
     },
@@ -212,14 +212,14 @@ function createStyles(colors: ThemeColors) {
     title: {
       flexShrink: 1,
       color: colors.ink,
-      fontSize: 22,
+      fontSize: 25,
       fontWeight: '600',
       marginTop: 4,
       letterSpacing: -0.5,
     },
     backButton: {
-      width: 34,
-      height: 34,
+      width: 44,
+      height: 44,
       alignItems: 'center',
       justifyContent: 'center',
       borderRadius: 11,
@@ -228,20 +228,26 @@ function createStyles(colors: ThemeColors) {
       backgroundColor: colors.white,
     },
     manageButton: {
+      minHeight: 44,
       flexDirection: 'row',
       alignItems: 'center',
       gap: 6,
-      paddingHorizontal: 11,
-      paddingVertical: 8,
+      paddingHorizontal: 14,
       borderRadius: 11,
       borderWidth: 1,
       borderColor: colors.line,
       backgroundColor: colors.white,
     },
     disabled: { opacity: 0.5 },
-    manageLabel: { color: colors.green, fontSize: 10, fontWeight: '700' },
+    manageLabel: { color: colors.green, fontSize: 11, fontWeight: '700' },
     pressed: { opacity: 0.72 },
-    intro: { color: colors.muted, fontSize: 12, marginTop: 7, marginBottom: 15 },
+    intro: {
+      color: colors.muted,
+      fontSize: 13,
+      lineHeight: 20,
+      marginTop: 8,
+      marginBottom: 18,
+    },
     listHeader: { paddingBottom: 14 },
     sectionHeading: {
       flexDirection: 'row',
@@ -251,16 +257,16 @@ function createStyles(colors: ThemeColors) {
     },
     sectionTitle: {
       color: colors.green,
-      fontSize: 8,
+      fontSize: 10,
       fontWeight: '800',
       letterSpacing: 1.4,
     },
     sectionCount: {
       color: colors.muted,
-      fontSize: 9,
+      fontSize: 11,
       fontWeight: '700',
     },
-    folderList: { gap: 9 },
+    folderList: { gap: 8 },
     empty: {
       alignItems: 'center',
       paddingHorizontal: 12,
@@ -276,22 +282,23 @@ function createStyles(colors: ThemeColors) {
     },
     message: {
       color: colors.muted,
-      fontSize: 12,
-      lineHeight: 18,
+      fontSize: 13,
+      lineHeight: 20,
       textAlign: 'center',
     },
     action: {
       marginTop: 10,
+      minHeight: 44,
       paddingHorizontal: 17,
-      paddingVertical: 11,
+      justifyContent: 'center',
       borderRadius: 10,
-      backgroundColor: colors.green,
+      backgroundColor: colors.greenDark,
     },
     actionText: {
-      color: colors.white,
-      fontSize: 12,
+      color: colors.onGreen,
+      fontSize: 13,
       fontWeight: '700',
     },
-    list: { paddingBottom: 20, gap: 10 },
+    list: { paddingBottom: 24, gap: 10 },
   });
 }

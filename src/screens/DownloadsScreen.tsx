@@ -305,29 +305,29 @@ function renderEmptySection({
 function createStyles(colors: ThemeColors) {
   return StyleSheet.create({
     content: { flex: 1 },
-    contentContainer: { paddingHorizontal: 16, paddingBottom: 24 },
-    header: { paddingTop: 19, paddingBottom: 9 },
+    contentContainer: { paddingHorizontal: 16, paddingBottom: 28 },
+    header: { paddingTop: 24, paddingBottom: 12 },
     eyebrow: {
       color: colors.green,
-      fontSize: 8,
+      fontSize: 10,
       fontWeight: '800',
       letterSpacing: 1.8,
     },
     title: {
       color: colors.ink,
-      fontSize: 22,
+      fontSize: 25,
       fontWeight: '700',
       marginTop: 4,
       letterSpacing: -0.5,
     },
-    intro: { color: colors.muted, fontSize: 11, lineHeight: 17, marginTop: 7 },
+    intro: { color: colors.muted, fontSize: 13, lineHeight: 20, marginTop: 8 },
     sectionTitle: {
       color: colors.green,
-      fontSize: 8,
+      fontSize: 10,
       fontWeight: '800',
       letterSpacing: 1.3,
-      marginTop: 15,
-      marginBottom: 9,
+      marginTop: 18,
+      marginBottom: 10,
     },
     empty: {
       alignItems: 'center',
@@ -336,15 +336,15 @@ function createStyles(colors: ThemeColors) {
     },
     emptyText: {
       color: colors.muted,
-      fontSize: 10,
-      lineHeight: 15,
+      fontSize: 12,
+      lineHeight: 18,
       textAlign: 'center',
       marginTop: 8,
     },
     emptyHint: {
       color: colors.muted,
-      fontSize: 10,
-      lineHeight: 15,
+      fontSize: 12,
+      lineHeight: 18,
       paddingHorizontal: 4,
       paddingBottom: 5,
     },
@@ -354,6 +354,6 @@ function createStyles(colors: ThemeColors) {
       gap: 8,
       paddingBottom: 5,
     },
-    error: { color: colors.error, fontSize: 10, lineHeight: 15, marginTop: 8 },
+    error: { color: colors.error, fontSize: 12, lineHeight: 18, marginTop: 8 },
   });
 }

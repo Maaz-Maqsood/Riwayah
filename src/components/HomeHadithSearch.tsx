@@ -80,7 +80,7 @@ export function HomeHadithSearch({
           <Text style={styles.searchButtonText}>
             {searchState.loading ? 'Searching collections…' : 'Search all books'}
           </Text>
-          <AppIcon name="arrow-right" size={16} color="#FFFFFF" />
+          <AppIcon name="arrow-right" size={16} color={colors.onGreen} />
         </Pressable>
       </View>
 
@@ -165,15 +165,15 @@ function createStyles(colors: ThemeColors) {
     headingCopy: { flex: 1 },
     eyebrow: {
       color: colors.green,
-      fontSize: 7,
+      fontSize: 10,
       fontWeight: '800',
       letterSpacing: 1.5,
     },
     title: { color: colors.ink, fontSize: 17, fontWeight: '700', marginTop: 2 },
     description: {
       color: colors.muted,
-      fontSize: 10,
-      lineHeight: 15,
+      fontSize: 12,
+      lineHeight: 18,
       marginTop: 8,
       marginBottom: 13,
     },
@@ -190,7 +190,7 @@ function createStyles(colors: ThemeColors) {
     },
     resultsEyebrow: {
       color: colors.green,
-      fontSize: 8,
+      fontSize: 10,
       fontWeight: '800',
       letterSpacing: 1.5,
     },
@@ -200,16 +200,16 @@ function createStyles(colors: ThemeColors) {
       fontWeight: '700',
       marginTop: 3,
     },
-    resultCount: { color: colors.muted, fontSize: 10, fontWeight: '700' },
+    resultCount: { color: colors.muted, fontSize: 11, fontWeight: '700' },
     warning: {
       color: colors.error,
-      fontSize: 10,
-      lineHeight: 15,
+      fontSize: 12,
+      lineHeight: 18,
       marginBottom: 10,
     },
     noResults: {
       color: colors.muted,
-      fontSize: 11,
+      fontSize: 12,
       lineHeight: 17,
       textAlign: 'center',
       paddingHorizontal: 18,
@@ -218,17 +218,17 @@ function createStyles(colors: ThemeColors) {
       backgroundColor: colors.white,
     },
     searchButton: {
-      minHeight: 43,
+      minHeight: 48,
       flexDirection: 'row',
       alignItems: 'center',
       justifyContent: 'center',
       gap: 8,
       marginTop: 10,
       borderRadius: 12,
-      backgroundColor: colors.green,
+      backgroundColor: colors.greenDark,
     },
     searchButtonDisabled: { opacity: 0.45 },
     searchButtonPressed: { opacity: 0.8 },
-    searchButtonText: { color: '#FFFFFF', fontSize: 11, fontWeight: '800' },
+    searchButtonText: { color: colors.onGreen, fontSize: 12, fontWeight: '800' },
   });
 }

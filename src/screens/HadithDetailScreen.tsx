@@ -194,7 +194,7 @@ export function HadithDetailScreen({
                 pressed && styles.actionPressed,
               ]}
             >
-              <AppIcon name="share" size={16} color="#FFFFFF" />
+              <AppIcon name="share" size={16} color={colors.onGreen} />
               <Text style={styles.shareLabel}>Share</Text>
             </Pressable>
           </View>
@@ -310,7 +310,7 @@ function createStyles(colors: ThemeColors) {
   return StyleSheet.create({
     container: { flex: 1 },
     pager: {
-      minHeight: 66,
+      minHeight: 72,
       flexDirection: 'row',
       alignItems: 'center',
       paddingHorizontal: 20,
@@ -319,8 +319,8 @@ function createStyles(colors: ThemeColors) {
       backgroundColor: colors.paper,
     },
     pagerButton: {
-      width: 40,
-      height: 40,
+      width: 44,
+      height: 44,
       alignItems: 'center',
       justifyContent: 'center',
       borderRadius: 13,
@@ -336,32 +336,32 @@ function createStyles(colors: ThemeColors) {
       alignItems: 'baseline',
       gap: 5,
     },
-    pagerCurrent: { color: colors.ink, fontSize: 14, fontWeight: '800' },
-    pagerTotal: { color: colors.muted, fontSize: 11, fontWeight: '600' },
+    pagerCurrent: { color: colors.ink, fontSize: 16, fontWeight: '800' },
+    pagerTotal: { color: colors.muted, fontSize: 12, fontWeight: '600' },
     pagerLabel: {
       color: colors.muted,
-      fontSize: 7,
+      fontSize: 9,
       fontWeight: '800',
       letterSpacing: 1.1,
       marginTop: 2,
     },
-    detailHeading: { marginBottom: 16 },
+    detailHeading: { marginBottom: 18 },
     eyebrow: {
       color: colors.green,
-      fontSize: 8,
+      fontSize: 10,
       fontWeight: '800',
       letterSpacing: 1.4,
     },
-    bookName: { color: colors.ink, fontSize: 16, fontWeight: '700', marginTop: 4 },
+    bookName: { color: colors.ink, fontSize: 18, fontWeight: '700', marginTop: 5 },
     scroll: { flex: 1 },
-    content: { padding: 16, paddingBottom: 26 },
+    content: { padding: 16, paddingBottom: 28 },
     card: {
-      paddingHorizontal: 18,
-      paddingTop: 17,
-      paddingBottom: 16,
+      paddingHorizontal: 20,
+      paddingTop: 19,
+      paddingBottom: 18,
       borderWidth: 1,
       borderColor: colors.line,
-      borderRadius: 20,
+      borderRadius: 22,
       backgroundColor: colors.white,
       shadowColor: colors.shadow,
       shadowOffset: { width: 0, height: 3 },
@@ -397,8 +397,8 @@ function createStyles(colors: ThemeColors) {
     },
     gradeText: { color: colors.gold, fontSize: 9, fontWeight: '700' },
     saveButton: {
-      width: 38,
-      height: 36,
+      width: 44,
+      height: 44,
       alignItems: 'center',
       justifyContent: 'center',
       marginLeft: 'auto',
@@ -421,10 +421,10 @@ function createStyles(colors: ThemeColors) {
       fontSize: 24,
       lineHeight: 54,
     },
-    actions: { flexDirection: 'row', gap: 9, marginTop: 21 },
+    actions: { flexDirection: 'row', gap: 10, marginTop: 22 },
     actionButton: {
       flex: 1,
-      minHeight: 44,
+      minHeight: 48,
       flexDirection: 'row',
       alignItems: 'center',
       justifyContent: 'center',
@@ -435,9 +435,12 @@ function createStyles(colors: ThemeColors) {
       backgroundColor: colors.soft,
     },
     actionPressed: { opacity: 0.75 },
-    copyLabel: { color: colors.green, fontSize: 11, fontWeight: '700' },
-    shareButton: { backgroundColor: colors.green, borderColor: colors.green },
-    shareLabel: { color: '#FFFFFF', fontSize: 11, fontWeight: '700' },
+    copyLabel: { color: colors.green, fontSize: 12, fontWeight: '700' },
+    shareButton: {
+      backgroundColor: colors.greenDark,
+      borderColor: colors.greenDark,
+    },
+    shareLabel: { color: colors.onGreen, fontSize: 12, fontWeight: '700' },
     feedback: {
       flexDirection: 'row',
       alignItems: 'center',
@@ -449,7 +452,7 @@ function createStyles(colors: ThemeColors) {
       backgroundColor: colors.paleGreen,
     },
     feedbackError: { backgroundColor: colors.soft },
-    feedbackText: { flex: 1, color: colors.green, fontSize: 10, lineHeight: 15 },
+    feedbackText: { flex: 1, color: colors.green, fontSize: 11, lineHeight: 17 },
     feedbackTextError: { color: colors.error },
     divider: {
       height: 1,
@@ -460,16 +463,16 @@ function createStyles(colors: ThemeColors) {
     referenceBlock: { gap: 6 },
     referenceLabel: {
       color: colors.green,
-      fontSize: 8,
+      fontSize: 10,
       fontWeight: '800',
       letterSpacing: 1.2,
       marginBottom: 2,
     },
-    referenceValue: { color: colors.ink, fontSize: 12, fontWeight: '700' },
-    editionValue: { color: colors.muted, fontSize: 10, lineHeight: 15 },
+    referenceValue: { color: colors.ink, fontSize: 13, fontWeight: '700' },
+    editionValue: { color: colors.muted, fontSize: 11, lineHeight: 17 },
     attribution: {
       color: colors.muted,
-      fontSize: 8,
+      fontSize: 9,
       fontWeight: '700',
       letterSpacing: 1,
       marginTop: 22,

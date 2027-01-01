@@ -15,7 +15,7 @@ export function LoadingPanel({
 
   return (
     <View style={styles.panel}>
-      <ActivityIndicator color={colors.green} size={hint ? 'large' : 'small'} />
+      <ActivityIndicator color={colors.green} size="large" />
       <Text style={styles.label}>{label}</Text>
       {hint && <Text style={styles.hint}>{hint}</Text>}
     </View>
@@ -31,7 +31,7 @@ function createStyles(colors: ThemeColors) {
       justifyContent: 'center',
       gap: 10,
     },
-    label: { color: colors.muted, fontSize: 12 },
-    hint: { color: colors.muted, fontSize: 11, marginTop: 3 },
+    label: { color: colors.muted, fontSize: 14 },
+    hint: { color: colors.muted, fontSize: 12, marginTop: 3 },
   });
 }

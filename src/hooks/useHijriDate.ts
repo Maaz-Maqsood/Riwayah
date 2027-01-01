@@ -1,4 +1,5 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useNetworkState } from 'expo-network';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import {
   getCachedHijriDate,
   saveCachedHijriDate,
@@ -21,6 +22,19 @@ type HijriDateState = {
 export function useHijriDate(dayOffset: number) {
   const [retryCount, setRetryCount] = useState(0);
   const [state, setState] = useState<HijriDateState | null>(null);
+  const networkState = useNetworkState();
+  const isOnline =
+    networkState.isInternetReachable ?? networkState.isConnected;
+  const previousOnline = useRef<boolean | undefined>(undefined);
+
+  useEffect(() => {
+    if (previousOnline.current === false && isOnline === true) {
+      setRetryCount((current) => current + 1);
+    }
+    if (isOnline !== undefined) {
+      previousOnline.current = isOnline;
+    }
+  }, [isOnline]);
 
   useEffect(() => {
     let active = true;

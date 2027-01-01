@@ -138,7 +138,7 @@ export function BookPicker({
 function createStyles(colors: ThemeColors) {
   return StyleSheet.create({
     trigger: {
-      minHeight: 62,
+      minHeight: 68,
       flexDirection: 'row',
       alignItems: 'center',
       paddingHorizontal: 11,
@@ -160,13 +160,13 @@ function createStyles(colors: ThemeColors) {
     triggerCopy: { flex: 1 },
     triggerEyebrow: {
       color: colors.muted,
-      fontSize: 7,
+      fontSize: 10,
       fontWeight: '800',
       letterSpacing: 1.1,
     },
     triggerTitle: {
       color: colors.ink,
-      fontSize: 12,
+      fontSize: 14,
       fontWeight: '700',
       marginTop: 4,
     },
@@ -176,7 +176,7 @@ function createStyles(colors: ThemeColors) {
       maxHeight: '85%',
       paddingHorizontal: 20,
       paddingTop: 10,
-      paddingBottom: 26,
+      paddingBottom: 32,
       borderTopLeftRadius: 28,
       borderTopRightRadius: 28,
       borderWidth: 1,
@@ -193,16 +193,22 @@ function createStyles(colors: ThemeColors) {
     },
     eyebrow: {
       color: colors.green,
-      fontSize: 8,
+      fontSize: 10,
       fontWeight: '800',
       letterSpacing: 1.6,
     },
-    title: { color: colors.ink, fontSize: 22, fontWeight: '700', marginTop: 5 },
-    description: { color: colors.muted, fontSize: 11, marginTop: 4, marginBottom: 15 },
+    title: { color: colors.ink, fontSize: 24, fontWeight: '700', marginTop: 6 },
+    description: {
+      color: colors.muted,
+      fontSize: 13,
+      lineHeight: 19,
+      marginTop: 5,
+      marginBottom: 16,
+    },
     bookList: { flexGrow: 0, maxHeight: 410, marginTop: 12 },
     bookListContent: { gap: 7, paddingBottom: 3 },
     bookRow: {
-      minHeight: 62,
+      minHeight: 68,
       flexDirection: 'row',
       alignItems: 'center',
       paddingHorizontal: 10,
@@ -223,8 +229,8 @@ function createStyles(colors: ThemeColors) {
     },
     bookNumberText: { color: colors.green, fontSize: 10, fontWeight: '800' },
     bookCopy: { flex: 1 },
-    bookName: { color: colors.ink, fontSize: 12, fontWeight: '700' },
-    bookMeta: { color: colors.muted, fontSize: 9, marginTop: 3 },
+    bookName: { color: colors.ink, fontSize: 14, fontWeight: '700' },
+    bookMeta: { color: colors.muted, fontSize: 11, marginTop: 4 },
     emptyText: {
       color: colors.muted,
       fontSize: 12,
